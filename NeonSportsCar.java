@@ -163,7 +163,7 @@ public class NeonSportsCar extends JPanel implements ActionListener {
     @Override
     public void actionPerformed(ActionEvent e) {
         wheelRotation += 10;
-        carX += 2;
+        carX += 2;  
 
         if (carX > getWidth() - 500) {
             carX = 0;
