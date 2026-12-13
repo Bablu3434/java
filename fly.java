@@ -1,4 +1,4 @@
-Main extends JPanelpublic class fly {
+public class fly {
     public static void main(String args[]) {
 
         int n = 5;
