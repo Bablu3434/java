@@ -3,6 +3,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 import java.util.Random;
+import java.awt.Rectangle;
 
 public class CarRacing extends JPanel implements ActionListener, KeyListener {
 
@@ -74,11 +75,12 @@ public class CarRacing extends JPanel implements ActionListener, KeyListener {
             }
 
             Rectangle player = new Rectangle(carX, carY, 40, 70);
-            Rectangle enemy = new Rectangle(enemyX, enemyY, 40, 70);
+Rectangle enemy = new Rectangle(enemyX, enemyY, 40, 70);
 
-            if (player.intersects(enemy)) {
-                gameOver = true;
-            }
+// Collision Detection
+if (player.intersects(enemy)) {
+    gameOver = true;
+}
         }
 
         repaint();
